@@ -74,7 +74,7 @@ V.home = () => {
   <section class="max-w-7xl mx-auto px-4 sm:px-6 pb-16">
     <div class="rounded-3xl bg-gray-900 text-white p-8 sm:p-12 grid md:grid-cols-2 gap-8 items-center">
       <div><p class="text-xs tracking-widest uppercase text-white/60">Câu chuyện thương hiệu</p><h3 class="font-display text-3xl font-bold mt-2">Urban Chic® – từ những chiếc T-shirt giới hạn</h3>
-      <p class="text-sm text-white/70 mt-3 leading-relaxed">Thành lập đầu năm 2025 bởi 4 nhà sáng lập trẻ, Urban Chic theo đuổi phong cách thời trang thành thị hiện đại, năng động và thanh lịch – dung hòa giữa sáng tạo thiết kế và kỷ luật công nghệ, mang lại hành trình mua sắm trực tuyến mượt mà và minh bạch.</p></div>
+      <p class="text-sm text-white/70 mt-3 leading-relaxed">Thành lập đầu năm 2025, Urban Chic theo đuổi phong cách thời trang thành thị hiện đại, năng động và thanh lịch – dung hòa giữa sáng tạo thiết kế và kỷ luật công nghệ, mang lại hành trình mua sắm trực tuyến mượt mà và minh bạch.</p></div>
       <div class="grid grid-cols-3 gap-4 text-center">${[['2025', 'Năm thành lập'], ['18+', 'Mẫu sản phẩm'], ['4.8★', 'Đánh giá TB']].map(([a, b]) => `<div class="rounded-2xl bg-white/10 py-6"><p class="text-2xl font-bold">${a}</p><p class="text-xs text-white/60 mt-1">${b}</p></div>`).join('')}</div>
     </div>
   </section>`;
